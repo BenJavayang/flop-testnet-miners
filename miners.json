@@ -683,8 +683,20 @@
       "endpoint": "https://terrorist-sheets-cheers-naturals.trycloudflare.com",
       "model": "qwen/qwen3-4b",
       "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
-      "minEscrowFlop": 0.5,
-      "recommendedEscrowFlop": 1.0,
+      "minEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 4.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "benjavayang-l4-2",
+      "operator": "BenJavayang",
+      "miner": "5GxUDJ9XHYx3V6Deuti5VZv5fqDUb5RFFBURo6iqyyBKXyHi",
+      "endpoint": "https://answers-advertisements-courts-context.trycloudflare.com",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 4.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
